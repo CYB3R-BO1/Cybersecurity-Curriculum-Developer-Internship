@@ -79,6 +79,8 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    - Set "Attached to" → "Internal Network"
    - Name: "SecurityLab"
 
+> ⚠️ **Having VM setup issues?** See [VM Setup and Installation Issues](TROUBLESHOOTING.md#vm-setup-and-installation-issues) in the troubleshooting guide.
+
 ![Kali Linux desktop after successful login](/images/ss2.png)
 
 #### Step 3: Set Up Ubuntu Server VM (Target Machine)
@@ -101,6 +103,8 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
 3. Configure network settings:
    - Set "Attached to" → "Internal Network"
    - Name: "SecurityLab" (same as Kali)
+
+> 💡 **Ubuntu Server showing terminal?** This is normal! See [Ubuntu Server Configuration](TROUBLESHOOTING.md#ubuntu-server-configuration) for what to type first.
 
 ![Both VMs running simultaneously in VirtualBox](/images/ss3.png)
 
@@ -157,6 +161,8 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    From Kali: `ping 192.168.100.20`
    From Ubuntu: `ping 192.168.100.10`
 
+> 🚨 **VMs can't ping each other?** This is the most common issue! See [Network Configuration Problems](TROUBLESHOOTING.md#network-configuration-problems) for step-by-step solutions.
+
 ![Showing successful ping results between both machines](/images/ss4.png)
 
 #### Step 5: Install and Configure Suricata IDS on Kali
@@ -191,6 +197,8 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    ```bash
    sudo suricata -T -c /etc/suricata/suricata.yaml -v
    ```
+
+> 🔧 **Suricata won't start or configuration fails?** See [Suricata Installation and Configuration](TROUBLESHOOTING.md#suricata-installation-and-configuration) for detailed solutions and error explanations.
 
 ![successful Suricata configuration test results](/images/ss5.png)
 
@@ -446,31 +454,59 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
 
 ---
 
-## Troubleshooting Common Issues
+## ⚠️ Need Help? Check the Troubleshooting Guide!
+
+**🔧 Experiencing issues?** Most common problems are covered in our comprehensive **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** guide, including:
+
+- VM setup and network configuration problems
+- Ubuntu Server terminal navigation
+- SSH service installation issues
+- Kali Linux network interface problems
+- Suricata installation and configuration errors
+- Empty log files and monitoring issues
+- Performance optimization tips
+- Step-by-step diagnostic procedures
+
+**📋 Quick troubleshooting checklist:**
+
+- [ ] Both VMs on same "Internal Network" in VirtualBox
+- [ ] Correct IP addresses configured (192.168.100.10/20)
+- [ ] Services restarted after configuration changes
+- [ ] Commands run with `sudo` when required
+
+**For detailed solutions to 25+ common issues, see: [TROUBLESHOOTING.md](TROUBLESHOOTING.md)**
+
+---
+
+## Basic Troubleshooting Quick Reference
 
 ### Network Connectivity Problems
 
 - **Issue:** VMs cannot ping each other
 - **Solution:** Verify both VMs are on the same "Internal Network" and have correct IP addresses
 - **Check:** `ip addr show` on both machines
+- **Full solution:** See [Network Configuration Problems](TROUBLESHOOTING.md#network-configuration-problems) in troubleshooting guide
 
 ### Suricata Not Starting
 
 - **Issue:** Configuration errors preventing startup
 - **Solution:** Run `sudo suricata -T -c /etc/suricata/suricata.yaml -v` to check config
 - **Common fixes:** Check YAML syntax, verify interface names, ensure proper permissions
+- **Full solution:** See [Suricata Installation and Configuration](TROUBLESHOOTING.md#suricata-installation-and-configuration) in troubleshooting guide
 
 ### No Alerts Generated
 
 - **Issue:** Attacks not triggering alerts
 - **Solution:** Verify rules syntax, check threshold values, ensure traffic is flowing through monitored interface
 - **Debug:** Use `sudo tcpdump -i eth0` to verify traffic capture
+- **Full solution:** See [Log Monitoring and Alerts](TROUBLESHOOTING.md#log-monitoring-and-alerts) in troubleshooting guide
 
 ### Performance Issues
 
 - **Issue:** VM running slowly
 - **Solution:** Allocate more RAM to VMs, close unnecessary applications on host machine
 - **Optimization:** Reduce Suricata logging verbosity if needed
+- **Full solution:** See [Performance and Resource Problems](TROUBLESHOOTING.md#performance-and-resource-problems) in troubleshooting guide
 
 ---
 
@@ -662,6 +698,6 @@ The combination of technical skills, security knowledge, and practical experienc
 
 ---
 
-_Project developed for Technical Cybersecurity Curriculum Developer Internship - October 2025_
-_Estimated completion time: 4-6 hours_
+_Project developed for Technical Cybersecurity Curriculum Developer Internship - October 2025_  
+_Estimated completion time: 4-6 hours_  
 _Difficulty level: Beginner to Intermediate_

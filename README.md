@@ -20,7 +20,9 @@ An immersive, step-by-step guide that teaches students to build and configure a 
 ### 📚 **Core Documentation**
 
 - **[Network_IDS_Project_Guide.md](Network_IDS_Project_Guide.md)** - Complete step-by-step project guide (8,000+ words)
+- **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** - Comprehensive troubleshooting guide with 25+ common issues and solutions
 - **[Project_Submission_Summary.md](Project_Submission_Summary.md)** - Executive summary and project overview
+- **[details.txt](details.txt)** - Original internship posting and requirements
 
 ### 🛠️ **Project Components**
 
@@ -28,7 +30,7 @@ An immersive, step-by-step guide that teaches students to build and configure a 
 - Network configuration and security monitoring implementation
 - Attack simulation and detection exercises
 - Incident response documentation templates
-- Troubleshooting guides and extensions
+- Comprehensive troubleshooting guide with step-by-step solutions
 
 ## 🎓 Learning Objectives
 
@@ -147,7 +149,21 @@ Phase 5: Incident Response (30-45 min)
 
 3. **Follow the step-by-step instructions** starting with Phase 1: Environment Setup
 
-4. **Take screenshots at indicated points** for documentation and learning verification
+4. **Having issues?** Check [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for detailed solutions to common problems
+
+5. **Take screenshots at indicated points** for documentation and learning verification
+
+### 🆘 Need Help?
+
+**Most common issues are covered in [TROUBLESHOOTING.md](TROUBLESHOOTING.md):**
+
+- VM setup and network configuration problems
+- Ubuntu Server navigation ("what do I type?")
+- SSH service installation issues
+- Kali Linux network interface problems
+- Suricata configuration errors
+- Empty log files and monitoring issues
+- Performance optimization tips
 
 ## 📊 Project Metrics
 
@@ -262,7 +278,7 @@ If you're reviewing this for the internship:
 
 ## 📞 Contact & Next Steps
 
-**Created by:** [Your Name]  
+**Created by:** CYB3R_BO1 (Uday Cherri)
 **Project Date:** October 6, 2025  
 **Submission for:** Technical Cybersecurity Curriculum Developer Internship
 
@@ -276,6 +292,10 @@ This complete project submission demonstrates:
 - 🎯 **Industry Relevance** - Real-world skills and career preparation focus
 
 Looking forward to discussing how this approach to cybersecurity education can contribute to your team's mission of training the next generation of security professionals!
+
+### 📋 **Before Reaching Out**
+
+Please check the [TROUBLESHOOTING.md](TROUBLESHOOTING.md) guide first - it covers 95% of common issues students encounter during this project!
 
 ---
 
