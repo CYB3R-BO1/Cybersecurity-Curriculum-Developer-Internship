@@ -53,14 +53,14 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
 3. Accept all default settings during installation
 4. Restart your computer if prompted
 
-**📸 Screenshot Point 1:** Take a screenshot of the VirtualBox main window after successful installation.
+![VirtualBox main window after successful installation](/images/ss1.png)
 
 #### Step 2: Set Up Kali Linux VM (Security Analysis Machine)
 
 1. Open VirtualBox and click "New" to create a new virtual machine
 2. Configure the VM settings:
 
-   - **Name:** Kali-SecurityLab 
+   - **Name:** Kali-SecurityLab
    - **Type:** Linux
    - **Version:** Debian (64-bit)
    - **Memory:** 4096 MB (4GB)
@@ -79,7 +79,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    - Set "Attached to" → "Internal Network"
    - Name: "SecurityLab"
 
-**📸 Screenshot Point 2:** Take a screenshot of your Kali Linux desktop after successful login.
+![Kali Linux desktop after successful login](/images/ss2.png)
 
 #### Step 3: Set Up Ubuntu Server VM (Target Machine)
 
@@ -102,7 +102,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    - Set "Attached to" → "Internal Network"
    - Name: "SecurityLab" (same as Kali)
 
-**📸 Screenshot Point 3:** Take a screenshot showing both VMs running simultaneously in VirtualBox.
+![Both VMs running simultaneously in VirtualBox](/images/ss3.png)
 
 ---
 
@@ -157,7 +157,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    From Kali: `ping 192.168.100.20`
    From Ubuntu: `ping 192.168.100.10`
 
-**📸 Screenshot Point 4:** Take a screenshot showing successful ping results between both machines.
+![Showing successful ping results between both machines](/images/ss4.png)
 
 #### Step 5: Install and Configure Suricata IDS on Kali
 
@@ -192,7 +192,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    sudo suricata -T -c /etc/suricata/suricata.yaml -v
    ```
 
-**📸 Screenshot Point 5:** Take a screenshot of successful Suricata configuration test results.
+![successful Suricata configuration test results](/images/ss5.png)
 
 ---
 
@@ -235,7 +235,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
      - custom.rules
    ```
 
-**📸 Screenshot Point 6:** Take a screenshot of your custom rules file with the detection rules visible.
+![custom rules file with the detection rules](/images/ss6.png)
 
 #### Step 7: Start Monitoring and Log Analysis
 
@@ -278,7 +278,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    chmod +x ~/monitor_alerts.sh
    ```
 
-**📸 Screenshot Point 7:** Take a screenshot showing Suricata running and monitoring the network interface.
+![Suricata running and monitoring the network interface](/images/ss7.png)
 
 ---
 
@@ -324,7 +324,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    - Watch for alerts as attacks are executed
    - Note the different alert types and severity levels
 
-**📸 Screenshot Point 8:** Take a screenshot of your alert monitoring terminal showing detected attacks.
+![Alert monitoring terminal showing detected SSH Brute Force attack](/images/ss8.png)
 
 #### Step 9: Analyze Traffic with Wireshark
 
@@ -352,7 +352,7 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    - Look for patterns that match your IDS alerts
    - Examine packet details and timing
 
-**📸 Screenshot Point 9:** Take a screenshot of Wireshark showing captured attack traffic with applied filters.
+![Wireshark captured SSH Brute Force attack traffic with applied tcp filter](/images/ss9.png)
 
 ---
 
@@ -417,8 +417,6 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    sudo grep "ssh" /var/log/auth.log | tail -10
    ```
 
-**📸 Screenshot Point 10:** Take a screenshot of your completed incident response log with documented security events.
-
 #### Step 11: Create Detection Rule Improvements
 
 1. **Based on your testing, refine detection rules:**
@@ -445,8 +443,6 @@ In this hands-on project, you'll learn to set up and configure a basic Network I
    sudo suricata -T -c /etc/suricata/suricata.yaml -v
    sudo systemctl restart suricata
    ```
-
-**📸 Screenshot Point 11:** Take a screenshot showing your enhanced detection rules and successful configuration test.
 
 ---
 
